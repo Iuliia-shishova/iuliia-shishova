@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yulia Shishova — Product Marketing for B2B SaaS</title>
+<meta name="description" content="Product Marketing Manager for B2B SaaS, ad-tech and anti-fraud. Positioning, go-to-market and growth.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --violet:#7E6BFF;--magenta:#C689E5;--pink:#FF8FB5;
+  --grad:linear-gradient(135deg,#7E6BFF 0%,#C689E5 50%,#FF8FB5 100%);
+  --grad-h:linear-gradient(90deg,#7E6BFF 0%,#C689E5 50%,#FF8FB5 100%);
+  --grad-soft:linear-gradient(135deg,rgba(126,107,255,.12),rgba(255,143,181,.12));
+  --bg:#FAFAFC;--surface:#FFFFFF;--text:#141829;--soft:#2A2F4A;--muted:#5A6080;--line:#EBECF2;--chip:#F4F4F8;--brand:#6A56F0;--navbg:rgba(250,250,252,.85);
+  --font:"Inter Tight",system-ui,-apple-system,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace;
+  --shadow:0 12px 24px -6px rgba(20,24,41,.10),0 4px 8px -2px rgba(20,24,41,.04);
+  --shadow-btn:0 4px 16px rgba(126,107,255,.25);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#101322;--surface:#1A1D2E;--text:#F4F4F8;--soft:#D8DAE5;--muted:#A9ADBF;--line:#2F334A;--chip:#2F334A;--brand:#A99BFF;--navbg:rgba(16,19,34,.85);--shadow:0 12px 24px -6px rgba(0,0,0,.4);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#101322;--surface:#1A1D2E;--text:#F4F4F8;--soft:#D8DAE5;--muted:#A9ADBF;--line:#2F334A;--chip:#2F334A;--brand:#A99BFF;--navbg:rgba(16,19,34,.85);--shadow:0 12px 24px -6px rgba(0,0,0,.4);color-scheme:dark}
+*{box-sizing:border-box}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:focus-visible,.btn:focus-visible{outline:none;box-shadow:0 0 0 4px rgba(126,107,255,.3)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+section{padding:88px 0 0}
+h2{font-size:36px;font-weight:600;letter-spacing:-1.2px;line-height:1.1;margin:0 0 12px}
+.sub{color:var(--muted);max-width:56ch;margin:0 0 36px}
+
+/* Nav */
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--navbg);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navbg);z-index:21}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:-.3px}
+.dot{width:28px;height:28px;border-radius:50%;background:var(--grad);color:#fff;font-size:11px;display:flex;align-items:center;justify-content:center}
+.links{display:flex;gap:4px}
+.links a{font-size:14px;font-weight:500;padding:7px 12px;border-radius:999px;color:var(--muted)}
+.links a:hover{background:var(--chip);color:var(--text)}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;font:600 15px/1 var(--font);padding:14px 22px;border-radius:12px;border:1px solid transparent;transition:all .15s ease;cursor:pointer}
+.btn-grad{background:var(--grad);color:#fff;box-shadow:var(--shadow-btn)}
+.btn-grad:hover{transform:translateY(-1px);box-shadow:0 8px 24px rgba(126,107,255,.4)}
+.btn-sec{background:var(--surface);color:var(--text);border-color:var(--line)}
+.btn-sec:hover{border-color:var(--text)}
+.btn-white{background:#fff;color:#141829}
+.btn-white:hover{transform:translateY(-1px)}
+
+/* Hero */
+.hero{padding-top:88px}
+.badge{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;background:rgba(126,107,255,.12);color:var(--brand)}
+.badge i{width:8px;height:8px;border-radius:50%;background:#22C55E}
+h1{font-size:76px;font-weight:600;letter-spacing:-3px;line-height:.98;margin:24px 0 0;max-width:12ch}
+.grad{background:var(--grad-h);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.lead{font-size:20px;color:var(--muted);max-width:52ch;margin:28px 0 36px;line-height:1.5}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:64px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px}
+.stat b{display:block;font-size:40px;font-weight:600;letter-spacing:-1.5px;line-height:1}
+.stat span{display:block;margin-top:8px;font-size:14px;color:var(--muted)}
+
+/* Cards */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px}
+.card h3{font-size:20px;font-weight:600;letter-spacing:-.4px;margin:0 0 8px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.ico{width:40px;height:40px;border-radius:12px;background:var(--grad-soft);display:flex;align-items:center;justify-content:center;margin-bottom:18px;color:var(--brand)}
+.ico svg{width:20px;height:20px}
+.tag{font-family:var(--mono);font-size:12px;color:var(--brand);margin-bottom:10px;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.chip{font-size:13px;font-weight:500;padding:6px 12px;border-radius:999px;background:var(--chip)}
+
+.card ul{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:7px}
+.card li{font-size:14px;color:var(--soft);padding-left:20px;position:relative;line-height:1.4}
+.card li::before{content:"";position:absolute;left:2px;top:7px;width:8px;height:8px;border-radius:50%;background:var(--grad)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.skills .card{padding:24px}
+.skills h3{font-size:17px;margin:0 0 4px}
+.skills .note{font-size:14px;color:var(--muted);margin:0}
+.skills .chips{margin-top:16px}
+.chip.brand{background:rgba(126,107,255,.12);color:var(--brand)}
+/* Timeline */
+.tl{border-left:2px solid var(--line);margin-left:6px}
+.row{position:relative;padding:0 0 28px 28px;display:grid;grid-template-columns:150px 1fr;gap:20px}
+.row::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--violet)}
+.row.now::before{background:var(--grad);border-color:transparent}
+.when{font-family:var(--mono);font-size:12px;color:var(--muted);padding-top:4px}
+.row h3{font-size:18px;font-weight:600;letter-spacing:-.3px;margin:0}
+.row h3 em{font-style:normal;color:var(--brand)}
+.row p{margin:4px 0 0;color:var(--muted);font-size:15px}
+
+/* Quote */
+.quote{background:var(--grad-soft);border:1px solid var(--line);border-radius:24px;padding:44px}
+.quote blockquote{margin:0;font-size:22px;line-height:1.45;letter-spacing:-.3px;font-weight:500;max-width:46ch}
+.who{display:flex;align-items:center;gap:12px;margin-top:28px}
+.who .dot{width:44px;height:44px;font-size:15px}
+.who b{display:block}.who span{font-size:14px;color:var(--muted)}
+
+/* Contact */
+.contact{background:var(--grad);border-radius:24px;padding:64px 48px;color:#fff;box-shadow:var(--shadow)}
+.contact h2{color:#fff;font-size:44px;max-width:16ch}
+.contact p{font-size:18px;max-width:48ch;margin:0 0 32px;opacity:.95}
+.contact .btn-sec{background:rgba(255,255,255,.16);color:#fff;border-color:rgba(255,255,255,.5)}
+.contact .btn-sec:hover{background:rgba(255,255,255,.28);border-color:#fff}
+.meta{margin-top:28px;font-family:var(--mono);font-size:13px;opacity:.9}
+footer{padding:40px 0 56px;color:var(--muted);font-size:14px;text-align:center}
+
+@media (max-width:820px){
+  h1{font-size:50px;letter-spacing:-2px}
+  .stats{grid-template-columns:1fr 1fr}.grid3{grid-template-columns:1fr}
+  .links a:not(:last-child){display:none}
+  .row{grid-template-columns:1fr;gap:4px}
+  .contact{padding:44px 26px}.contact h2{font-size:34px}
+  .quote{padding:28px}.quote blockquote{font-size:19px}
+  h2{font-size:30px}section{padding-top:64px}.hero{padding-top:56px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="dot">YS</span>Yulia Shishova</a>
+    <div class="links">
+      <a href="#work">What I do</a><a href="#skills">Skills</a><a href="#products">Products</a><a href="#path">Experience</a><a href="#words">Reviews</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<main id="top">
+<div class="wrap">
+
+<header class="hero">
+  <span class="badge"><i></i>Open to new opportunities</span>
+  <h1>Product marketing that makes tech <span class="grad">make sense</span></h1>
+  <p class="lead">I’m Yulia, a Product Marketing Manager for B2B SaaS, ad-tech and anti-fraud. I turn complex technical products into clear positioning, messaging and go-to-market plans that grow.</p>
+  <div class="cta">
+    <a class="btn btn-grad" href="mailto:yuliashi710@gmail.com">Email me</a>
+    <a class="btn btn-sec" href="https://www.linkedin.com/in/yulia-shishova">View LinkedIn</a>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>7+</b><span>years in marketing</span></div>
+    <div class="stat"><b>4</b><span>B2B SaaS products marketed</span></div>
+    <div class="stat"><b>7</b><span>companies, from ad-tech to SaaS</span></div>
+    <div class="stat"><b>C1</b><span>English, working daily with international teams</span></div>
+  </div>
+</header>
+
+<section id="work">
+  <h2>What I do</h2>
+  <p class="sub">Six areas where I help product teams, from the first positioning draft to the campaign report.</p>
+  <div class="grid3">
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v10H8l-4 4z"/></svg></div>
+      <h3>Positioning and messaging</h3><p>I turn complex technical solutions into a value proposition people understand on the first read.</p>
+      <ul><li>Value proposition and key messages</li><li>Product and brand positioning</li><li>Simple language for technical products</li></ul></div>
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-8 5-14 14-14 0 9-6 14-14 14z"/><path d="M5 19l5-5"/></svg></div>
+      <h3>Go-to-market and launches</h3><p>Launch plans for products and new features, built together with the teams that ship them.</p>
+      <ul><li>Go-to-market strategy</li><li>Feature and update launches</li><li>Work with product, engineering and sales</li></ul></div>
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14v16H5z"/><path d="M9 9h6M9 13h6M9 17h3"/></svg></div>
+      <h3>Content and communication</h3><p>Content that supports sales and brings in leads, with one voice across channels.</p>
+      <ul><li>Content and communication strategy</li><li>Landing pages and presentations</li><li>Articles, ad copy and sales materials</li></ul></div>
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5M4 19h16M8 15l4-5 3 3 5-7"/></svg></div>
+      <h3>Paid and performance</h3><p>Campaigns that are launched, measured and improved against the funnel and the budget.</p>
+      <ul><li>Google Ads and Telegram Ads</li><li>Budget management and reporting</li><li>Acquisition funnel optimization</li></ul></div>
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></div>
+      <h3>SEO and PR</h3><p>Visibility in search and in the media where the target audience reads.</p>
+      <ul><li>Semantic core and landing page optimization</li><li>Publications and reviews in IT media</li><li>Bloggers and independent review sites</li></ul></div>
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M17 5a3 3 0 010 6M21 20c0-2.5-1.5-4.5-4-5.3"/></svg></div>
+      <h3>Research and audience</h3><p>Decisions based on the market, the competition and what users actually do.</p>
+      <ul><li>Market and competitor analysis</li><li>Audience segmentation and customer journey</li><li>Hypothesis testing and end-to-end analytics</li></ul></div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <p class="sub">What I use every day, grouped by the kind of work.</p>
+  <div class="skills">
+    <div class="card"><h3>Strategy</h3><p class="note">Planning the product’s path to market.</p>
+      <div class="chips"><span class="chip brand">Product marketing</span><span class="chip brand">Go-to-market</span><span class="chip">Positioning</span><span class="chip">Messaging</span><span class="chip">Brand development</span><span class="chip">Marketing planning</span><span class="chip">New product launches</span></div></div>
+    <div class="card"><h3>Content and PR</h3><p class="note">Creating and distributing the story.</p>
+      <div class="chips"><span class="chip brand">Content strategy</span><span class="chip">Copywriting</span><span class="chip">Landing pages</span><span class="chip">Presentations</span><span class="chip">Sales enablement</span><span class="chip">PR campaigns</span><span class="chip">Blogger outreach</span><span class="chip">Conferences</span></div></div>
+    <div class="card"><h3>Channels</h3><p class="note">Where the audience is found.</p>
+      <div class="chips"><span class="chip brand">Google Ads</span><span class="chip brand">Telegram Ads</span><span class="chip">Yandex.Direct</span><span class="chip">Targeted social ads</span><span class="chip">SEO</span><span class="chip">SMM</span><span class="chip">Events and partnerships</span></div></div>
+    <div class="card"><h3>Research and analytics</h3><p class="note">Knowing the market before and after launch.</p>
+      <div class="chips"><span class="chip brand">Market research</span><span class="chip">Competitive analysis</span><span class="chip">Audience segmentation</span><span class="chip">Customer journey mapping</span><span class="chip">End-to-end analytics</span><span class="chip">Hypothesis testing</span></div></div>
+    <div class="card"><h3>Ways of working</h3><p class="note">How I work with teams and partners.</p>
+      <div class="chips"><span class="chip brand">Cross-team collaboration</span><span class="chip">Project management</span><span class="chip">Contractor management</span><span class="chip">Reporting</span><span class="chip">International teams</span></div></div>
+    <div class="card"><h3>Languages</h3><p class="note">Working languages.</p>
+      <div class="chips"><span class="chip brand">English · C1</span><span class="chip brand">Russian · native</span></div></div>
+  </div>
+</section>
+
+<section id="products">
+  <h2>Products I’ve taken to market</h2>
+  <p class="sub">Recent work in fraud prevention, customer support automation and community management.</p>
+  <div class="grid3" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr))">
+    <div class="card"><span class="tag">Keepflow, 2026</span><h3>Tracio</h3><p>Digital identification, device fingerprinting and fraud prevention.</p></div>
+    <div class="card"><span class="tag">Keepflow, 2026</span><h3>Respondo</h3><p>AI platform that automates customer support.</p></div>
+    <div class="card"><span class="tag">Keepflow, 2026</span><h3>Telm</h3><p>Automated moderation and analytics for Telegram communities.</p></div>
+    <div class="card"><span class="tag">Kadam, 2023–2026</span><h3>Kaminari Click</h3><p>B2B SaaS anti-fraud solution for digital advertising.</p></div>
+  </div>
+</section>
+
+<section id="path">
+  <h2>Experience</h2>
+  <p class="sub">From social media to product marketing for SaaS.</p>
+  <div class="tl">
+    <div class="row now"><div class="when">Apr – Dec 2026</div><div><h3>Senior Marketing Manager, <em>Keepflow</em></h3><p>Strategy, paid channels, SEO and PR for a portfolio of three international SaaS products.</p></div></div>
+    <div class="row"><div class="when">Oct 2023 – Feb 2026</div><div><h3>Product Marketing Manager, <em>Kaminari Click</em></h3><p>Positioning, messaging and go-to-market for a B2B anti-fraud product. Limassol, Cyprus.</p></div></div>
+    <div class="row"><div class="when">Feb 2022 – Oct 2023</div><div><h3>Marketing Manager, <em>ADxAD Network</em></h3><p>Market analytics, partner collaborations, events and lead generation for an ad network.</p></div></div>
+    <div class="row"><div class="when">Oct 2021 – Feb 2022</div><div><h3>Digital Marketing Manager, <em>Affmy</em></h3><p>Marketing strategy, partnerships, events and leads.</p></div></div>
+    <div class="row"><div class="when">Jul 2019 – Nov 2021</div><div><h3>Digital and SMM Manager, <em>Cpacash, Danila-Master, Produktovy Uchet</em></h3><p>Social media strategy, content, targeted ads, Yandex.Direct and Google Ads.</p></div></div>
+  </div>
+  <p class="sub" style="margin:8px 0 0">Education: Bachelor’s in Philology, Siberian Federal University, 2013–2017.</p>
+</section>
+
+<section id="words">
+  <h2>What colleagues say</h2>
+  <div class="quote" style="margin-top:28px">
+    <blockquote>Yulia’s partnership-building talents, forum finesse, and content creation skills are a winning combination. I enthusiastically recommend Yulia for her creativity, commitment, and all-around awesomeness.</blockquote>
+    <div class="who"><span class="dot">OP</span><div><b>Olena Perevertaylo</b><span>COO, ADxAD · LinkedIn recommendation, August 2023</span></div></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact">
+    <h2>Let’s talk about your product</h2>
+    <p>Hiring for product marketing, or want to discuss a collaboration? Write to me. I reply in English or Russian.</p>
+    <div class="cta">
+      <a class="btn btn-white" href="mailto:yuliashi710@gmail.com">yuliashi710@gmail.com</a>
+      <a class="btn btn-sec" href="https://www.linkedin.com/in/yulia-shishova">LinkedIn</a>
+    </div>
+    <div class="meta">Bangkok, Thailand · +66 95 417 3377</div>
+  </div>
+</section>
+
+</div>
+</main>
+<footer>© 2026 Yulia Shishova</footer>
+</body>
+</html>
